@@ -1,0 +1,17 @@
+{
+  "name": "localeguard-tr",
+  "version": "0.1.0",
+  "description": "Regression checks for Turkish search, casing and display formats in JavaScript applications",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "exports": "./src/index.js",
+  "bin": { "localeguard-tr": "src/cli.js" },
+  "files": ["src", "examples", "README.tr.md", "CONTRIBUTING.md", "CHANGELOG.md", "demo/index.html"],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo/build.js",
+    "check": "node src/cli.js --adapter examples/intl.js",
+    "compare": "node src/cli.js --adapter examples/naive.js"
+  }
+}
